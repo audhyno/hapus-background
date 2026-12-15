@@ -1,0 +1,29 @@
+{
+  "name": "Hapus Background: hapus latar foto otomatis",
+  "short_name": "Hapus BG",
+  "description": "Hapus background foto produk, orang, hewan, atau benda apa saja dengan AI, langsung di perangkat. Ganti latar, bikin stiker, unduh banyak sekaligus.",
+  "lang": "id",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#151a35",
+  "theme_color": "#151a35",
+  "icons": [
+    {
+      "src": "ikon/ikon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "ikon/ikon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "ikon/ikon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
