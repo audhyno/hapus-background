@@ -2,6 +2,8 @@
 
 Hapus background foto produk, orang, hewan, atau benda apa saja secara otomatis, langsung di browser. Latarnya bisa diganti putih, warna, gradasi, blur, atau gambar sendiri. Bisa juga bikin stiker WhatsApp atau foto marketplace, dan memproses banyak foto sekaligus.
 
+**Demo:** https://hapus-background-sandy.vercel.app (Vercel)
+
 Foto **tidak diunggah ke server mana pun**. Model AI berjalan di perangkatmu lewat WebAssembly.
 
 ## Fitur
